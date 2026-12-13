@@ -1,7 +1,7 @@
 export const colorWidgetSchema: Readonly<{
     currentVersion: number;
     createDefault(): {
-        value: any;
+        value: string;
     };
     decode(input: {
         dataVersion: number;
@@ -9,20 +9,20 @@ export const colorWidgetSchema: Readonly<{
     }): {
         dataVersion: number;
         data: {
-            value: any;
+            value: string;
         };
     };
     mapRichText(data: {
-        value: any;
+        value: string;
     }, transform: (html: string, fieldKey: string) => string): {
-        value: any;
+        value: string;
     };
     encode(data: {
-        value: any;
+        value: string;
     }): {
         dataVersion: number;
         data: {
-            value: any;
+            value: string;
         };
     };
 }>;

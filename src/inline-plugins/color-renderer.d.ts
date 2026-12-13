@@ -1,7 +1,11 @@
 /**
- * Create a read-only color-swatch renderer that shares the editor widget schema.
+ * @param {{ copy?: string, copied?: string, copyFailed?: string }} [messages]
  * @returns {import('../renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>}
  */
-export function createColorSwatchRenderer(): import("@shelamkoff/rector-model/renderer/runtimeTypes.js").InlineWidgetRenderer<{
+export function createColorSwatchRenderer({ copy, copied, copyFailed, }?: {
+    copy?: string;
+    copied?: string;
+    copyFailed?: string;
+}): import("@shelamkoff/rector-model/renderer/runtimeTypes.js").InlineWidgetRenderer<{
     value: string;
 }>;
