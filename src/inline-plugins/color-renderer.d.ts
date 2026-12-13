@@ -1,6 +1,6 @@
 /**
  * @param {{ copy?: string, copied?: string, copyFailed?: string }} [messages]
- * @returns {import('../renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>}
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>}
  */
 export function createColorSwatchRenderer({ copy, copied, copyFailed, }?: {
     copy?: string;

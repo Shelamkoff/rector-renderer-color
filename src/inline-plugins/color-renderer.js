@@ -6,14 +6,14 @@ const styles = Object.freeze([new URL('./color-swatch.css?no-inline', import.met
 /**
  * Create a themed color swatch that copies the displayed value.
  * @param {{ copy?: string, copied?: string, copyFailed?: string }} [messages]
- * @returns {import('../renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>}
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>}
  */
 export function createColorSwatchRenderer({
   copy = 'Copy color',
   copied = 'Color copied',
   copyFailed = 'Could not copy color',
 } = {}) {
-  return Object.freeze(/** @satisfies {import('../renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>} */ ({
+  return Object.freeze(/** @satisfies {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineWidgetRenderer<{value:string}>} */ ({
     type: 'color',
     styles,
     schema: colorWidgetSchema,
